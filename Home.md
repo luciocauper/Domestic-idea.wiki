@@ -4,9 +4,9 @@ Este serviço visa atender a um público em geral que passa por dificuldades ao 
 * Sistema de notificação a realização de tarefa atribuída
 * Gerenciamento de atividades concluídas
 
-Equipe: 
-Lúcio Cauper - 494099
-Vicente Neto - 516780
-Davyd Alves - 500958
-Vitória Kelly - 514762
-Camila de Paiva - 515002
+# Equipe: 
+- Lúcio Cauper - 494099
+- Vicente Neto - 516780
+- Davyd Alves - 500958
+- Vitória Kelly - 514762
+- Camila de Paiva - 515002

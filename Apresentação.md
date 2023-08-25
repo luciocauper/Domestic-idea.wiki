@@ -1,1 +1,6 @@
-#Teste
+# EQUIPE DO PROJETO
+
+# Davyd Alves Viana
+# Vicente Fernandes Duarte Neto
+# Lucio
+# Vitoria

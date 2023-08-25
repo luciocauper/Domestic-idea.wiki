@@ -3,3 +3,5 @@ Este serviço visa atender a um público em geral que passa por dificuldades ao 
 * Cadastro de atividades e atribuição dessas tarefas
 * Sistema de notificação a realização de tarefa atribuída
 * Gerenciamento de atividades concluídas
+
+Equipe: Lúcio Cauper, Vicente Neto, Davyd Alves, Vitória Kelly e Camila de Paiva

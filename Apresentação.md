@@ -5,7 +5,8 @@
 - Responsável pela pesquisas de requisitos.
 
 # Camila de Paiva Cavalcante
-- Responsável pela visão de negócios 
+- Responsável pela visão de negócios
+- Responsável pelos riscos de segurança do sistema.
 
 # Davyd Alves Viana
 - Responsável pelas visões de negócio.
@@ -16,7 +17,8 @@
 - Responsável pela manutenção do sistema
 
 # Vitoria Kelly Costa Leopoldo
-
+- Criação de requisitos 
+- Responsável pela pesquisas de requisitos.
 
 # CLIENTE
 

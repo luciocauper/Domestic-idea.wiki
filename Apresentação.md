@@ -3,7 +3,7 @@
 # Lucio Cauper Freitas de França
 - Responsável pela criação de requisitos dos sistema.
 - Responsável pela pesquisas de requisitos.
-- Responsável pelo Design
+- Responsável pelo Design do produto
 
 # Camila de Paiva Cavalcante
 - Responsável pela visão de negócios

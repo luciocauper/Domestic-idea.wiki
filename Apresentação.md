@@ -29,3 +29,5 @@
 # CLIENTE
 
 # USUÁRIO
+
+- O cliente que adquirir esse produto vai ganhar uma maneira simples e avançado de fazer sua organização de casa. 

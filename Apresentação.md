@@ -14,15 +14,17 @@
 - Responsável pelas visões de negócio.
 - Responsável pelos riscos de segurança do sistema.
 - Design de marketing
-- Programador do sistema
+
 
 # Vitoria Kelly Costa Leopoldo
 - Criação de requisitos 
 - Responsável pela pesquisas de requisitos.
+- Programador do sistema
 
 # Vicente Fernandes Duarte Neto ☕
-
+- Programador do sistema
 - Responsável pela manutenção do sistema
+- Analista de Testes
 
 # CLIENTE
 

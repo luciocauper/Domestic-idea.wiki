@@ -1,8 +1,8 @@
-# EQUIPE DO PROJETO
+# Equipe do Projeto
 
 # Lucio Cauper Freitas de França
-- Responsável pela criação de requisitos dos sistema.
-- Responsável pela pesquisas de requisitos.
+- Responsável pela criação de requisitos do sistema.
+- Responsável pelas pesquisas de requisitos.
 - Responsável pelo Design do produto
 
 # Camila de Paiva Cavalcante

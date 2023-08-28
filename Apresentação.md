@@ -18,10 +18,10 @@
 
 # Vitoria Kelly Costa Leopoldo
 - Criação de requisitos 
-- Responsável pela pesquisas de requisitos.
+- Responsável pelas pesquisas de requisitos.
 - Programador do sistema
 
-# Vicente Fernandes Duarte Neto ☕
+# Vicente Fernandes Duarte Neto
 - Programador do sistema
 - Responsável pela manutenção do sistema
 - Analista de Testes
@@ -30,4 +30,4 @@
 
 # USUÁRIO
 
-- O cliente que adquirir esse produto vai ganhar uma maneira simples e avançado de fazer sua organização de casa. 
+- O cliente que adquirir esse produto vai ganhar uma maneira simples e avançado de fazer sua organização de casa.

@@ -16,15 +16,17 @@
 
 
 ## **Conclusão de tarefa**
-* Selecione a tarefa na tela de rastreamento e clique em Concluída
-* As tarefas marcadas como concluídas para o histórico do usuário
 
 ## **Remover uma Tarefa**
- * Selecione a tarefa na tela de rastreamento e clique em remover
- * tarefas destinados são removidos automaticamente após alcançarem seus destinos
+ * Selecione um item na tela de rastreamento e clique em remover
+ * Itens destinados são removidos automaticamente após alcançarem seus destinos
 
 ## **Adicionar Tarefa**
-
+    *Adicionar Tarefas que com seus respectivos colaboradores.
+    *Modificação de Colaboradores.
+    *Adicionar categoria de cada Tarefa.
+    *Incluir mais de um colaborador para uma determinada Tarefa.
+    
 ## **Trocar Usuário Pendente**
 
 

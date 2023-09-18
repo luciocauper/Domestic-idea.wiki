@@ -16,7 +16,8 @@
 
 
 ## **Conclusão de tarefa**
-  
+  * Selecione a tarefa na tela de rastreamento e clique em Concluída
+  * As tarefas marcadas como concluídas para o histórico do usuário
 ## **Remover uma Tarefa**
  * Selecione um item na tela de rastreamento e clique em remover
  * Itens destinados são removidos automaticamente após alcançarem seus destinos

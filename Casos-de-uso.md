@@ -16,7 +16,7 @@
 
 
 ## **Conclusão de tarefa**
-
+  
 ## **Remover uma Tarefa**
  * Selecione um item na tela de rastreamento e clique em remover
  * Itens destinados são removidos automaticamente após alcançarem seus destinos
@@ -26,9 +26,14 @@
   * Modificação de Colaboradores.
   * Adicionar categoria de cada Tarefa.
   * Incluir mais de um colaborador para uma determinada Tarefa.
+  * Modificação de Horário de Tarefa.
     
 ## **Trocar Usuário Pendente (quando o usuário comprar ou vender uma tarefa)**
-
+  * Modificar Colaborador e ser ressarcido.
+  * Troca e venda de Tarefas.
+  * Selecionar o Método de pagamento.
+  * Trocar tarefa com outro usuário.
+  
 
 
 

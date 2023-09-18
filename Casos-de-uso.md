@@ -22,10 +22,10 @@
  * Itens destinados são removidos automaticamente após alcançarem seus destinos
 
 ## **Adicionar Tarefa**
-    *Adicionar Tarefas que com seus respectivos colaboradores.
-    *Modificação de Colaboradores.
-    *Adicionar categoria de cada Tarefa.
-    *Incluir mais de um colaborador para uma determinada Tarefa.
+  * Adicionar Tarefas que com seus respectivos colaboradores.
+  * Modificação de Colaboradores.
+  * Adicionar categoria de cada Tarefa.
+  * Incluir mais de um colaborador para uma determinada Tarefa.
     
 ## **Trocar Usuário Pendente**
 

@@ -1,5 +1,3 @@
-# Requisitos Funcionais
-
 # Cadastro de Atividades:
 - Os usuários devem poder criar atividades. 
 - As atividades devem incluir informações como título, descrição (opcional), data e hora.

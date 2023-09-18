@@ -1,5 +1,1 @@
-| ID | Regras |Mutalidade | Fonte |
-|----|---------|-------------|-------------|
-| 1 | 1 | Inicio da concepção do Projeto |
-| 2 | 2 | Primeiras Entregas do Projeto |
-| 3 | 3 | Entrega do Trabalho |
+![Regras de Negocios](https://i.ibb.co/sFvxr5Q/Captura-de-tela-2023-09-18-202711.png)

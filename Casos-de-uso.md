@@ -27,7 +27,7 @@
   * Adicionar categoria de cada Tarefa.
   * Incluir mais de um colaborador para uma determinada Tarefa.
     
-## **Trocar Usuário Pendente**
+## **Trocar Usuário Pendente (quando o usuário comprar ou vender uma tarefa)**
 
 
 

@@ -1,14 +1,19 @@
-**Escopo:** Aplicação do Domestic-idea
-**Nível: ** Objetivo do usuário
-**Ator principal:**usuário
+# Casos de Uso Completo****
 
-**interessados e interesses **
+**Escopo:** Aplicação do Domestic-idea
+**Nível:** Objetivo do usuário
+**Ator principal:** usuário
+
+**interessados e interesses**
 
 
 
 **Principal Cenário de Sucesso:**
 
 **Extensões:**
+
+Casos de Uso Informal# ****
+
 
 
 

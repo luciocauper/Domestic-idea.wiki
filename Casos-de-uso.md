@@ -1,4 +1,4 @@
-# Casos de Uso Completo****
+# Casos de Uso Completo
 
 **Escopo:** Aplicação do Domestic-idea
 **Nível:** Objetivo do usuário
@@ -12,12 +12,12 @@
 
 **Extensões:**
 
-Casos de Uso Informal# ****
+# Casos de Uso Informal
 
 
 
 
-# **Casos de Uso Resumido**
+# Casos de Uso Resumido
 
 
 ## **Conclusão de tarefa**

@@ -14,7 +14,8 @@
 
 # Casos de Uso Informal
 
-
+## Descrição Créditos:
+* Este caso de uso descreve como um usuário doméstico utiliza um sistema de gerenciamento de tarefas de casa que inclui um sistema de créditos e a opção de restaurar tarefas excluídas. Cada usuário começa com 6 créditos, e ao completar uma tarefa, ganha automaticamente 1 crédito, restaurando seu saldo para 6. Além disso, o usuário pode restaurar tarefas excluídas, se necessário.
 
 
 # Casos de Uso Resumido

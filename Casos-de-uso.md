@@ -17,6 +17,12 @@
 ## Descrição Créditos:
 * Este caso de uso descreve como um usuário doméstico utiliza um sistema de gerenciamento de tarefas de casa que inclui um sistema de créditos e a opção de restaurar tarefas excluídas. Cada usuário começa com 6 créditos, e ao completar uma tarefa, ganha automaticamente 1 crédito, restaurando seu saldo para 6. Além disso, o usuário pode restaurar tarefas excluídas, se necessário.
 
+## Criar uma nova tarefa: O usuário pode optar por criar uma nova tarefa a partir da tela principal. Ele insere os detalhes da nova tarefa, como descrição, data de vencimento e prioridade, a tarefa é adicionada à lista de tarefas pendentes.
+
+## Pontos de Extensão: Este caso de uso pode ser estendido para incluir recursos adicionais, como a compra de créditos adicionais, a definição de recompensas por acumular créditos ou a competição amigável com outros usuários para ver quem acumula mais créditos
+
+## Restaurar tarefas excluídas: Usuário percebe que uma tarefa importante foi acidentalmente excluída. Ele acessa a opção de "Tarefas Excluídas" ou "Lixeira" no sistema, em seguida o sistema exibe uma lista das tarefas excluídas anteriormente, o usuário seleciona a tarefa que deseja restaurar.
+
 
 # Casos de Uso Resumido
 

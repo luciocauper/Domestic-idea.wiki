@@ -62,7 +62,7 @@
     
 ### **Trocar Usuário Pendente (quando o usuário comprar ou vender uma tarefa)**
   * Modificar Colaborador e ser ressarcido.
-  * Troca e venda de Tarefas(Metodos de pagamento).
+  * Troca e venda de Tarefas(Métodos de pagamento).
   * Selecionar o Método de pagamento.
   * Trocar tarefa com outro usuário.
   

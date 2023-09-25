@@ -11,7 +11,7 @@
  
  **Garantia de sucesso:** O aplicativo enviará alertas quando a tarefa estiver pendente e notificará quando quando uma tarefa for concluída. 
 
- * **fluxo Principal:**
+ * **Fluxo Principal:**
 
     o aplicativo notifica que a tarefa está próxima de seu tempo expirar:
 

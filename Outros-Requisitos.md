@@ -3,6 +3,17 @@
 |:------:|:----------------------:|:----------------------------------:|:----------:|
 |        | 25 de Setembro de 2022 | A ser definido, sujeito a mudanças | A definir  |
 
+| Funcionalidade            | Gerenciar tarefas do Dia a Dia                                         |
+|---------------------------|------------------------------------------------------------------------|
+| Usuabilidade              | Interface amigável e fácil de Usar, App responsivo                     |
+| Confiabilidade            | App para Android que possui backup e recuperação de dados dos usuários |
+| Manutenabilidade          | Suporte a vários tipos de Android                                      |
+| Restrição e Implementação | Java                                                                   |
+| Componentes Comprados     | Créditos                                                               |
+| Componentes Livres        | Não tem                                                                |
+| Regras de Negócio         | Link                                                                   |
+|                           |                                                                        |
+
 
 # Regra de Dominio
 

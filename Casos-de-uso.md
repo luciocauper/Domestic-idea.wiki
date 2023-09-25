@@ -13,14 +13,14 @@
 
     o aplicativo notifica que a tarefa está próxima de seu tempo expirar:
 
-      1. Informa quanto tempo falta para concluir a tarefa
-      1. Informa quando passou até resolver a tarefa 
+      * Informa quanto tempo falta para concluir a tarefa
+      * Informa quando passou até resolver a tarefa 
      
     Caso as notificações tenham sido desativadas: 
-      1. O usuário terá que entrar no aplicativo para ter informações sobre as tarefas.
+      * O usuário terá que entrar no aplicativo para ter informações sobre as tarefas.
     
     Caso a tarefa tenha sido concluída:
-      1. O aplicativo notificará que determinado usuário concluiu uma determinada tarefa.
+      * O aplicativo notificará que determinado usuário concluiu uma determinada tarefa.
 ### Divisão de Tarefas 
 
 * **Pré-Requisito:** Ter usuários  disponíveis.
@@ -50,26 +50,22 @@ Usuários que desejam trabalhar coletivamente em prol de um bem maior.
 * **Ator Principal:** Usuário
 
 * **Garantia de Sucesso:** O usuário deve cadastrar todas as suas informações
-Fluxo Principal:
-      Dados pessoais
+* **Fluxo Principal:**
 
-        Nome completo 
-
-        Data de nascimento
+     **Dados pessoais:**
+    * Nome completo
+    * Data de nascimento
         
-  Informações de login
+  **Informações de login:**
 
-        Usuário
+    * Usuário 
+    * E-mail 
+    * Senha
 
-        E-mail
-
-        Senha
-
-  Formas de pagamento
-
-       1. Chave pix
-
-      1. Dados para transferências
+   **Dados Bancários:** 
+O usuário deve informar seu dados bancários para pode pagar receber quando comprar ou vendo uma tarefa. tais como:
+  * Chave Pix 
+  * Dados para transferências
 
    
 

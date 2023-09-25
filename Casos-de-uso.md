@@ -3,7 +3,9 @@
 # 
 
 **Escopo:** Aplicação do Domestic-idea
+
 **Nível:** Objetivo do usuário
+
 **Ator principal:** usuário
 
 **interessados e interesses**

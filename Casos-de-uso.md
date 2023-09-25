@@ -5,9 +5,7 @@
 
 *  **Ator principal:** Sistema
 
- * **Interessados:**
-
- Usuários que desejam receber informações sobre as tarefas sem ter que entrar no aplicativo 
+ * **Interessados:** Usuários que desejam receber informações sobre as tarefas sem ter que entrar no aplicativo 
  
  **Garantia de sucesso:** O aplicativo enviará alertas quando a tarefa estiver pendente e notificará quando quando uma tarefa for concluída. 
 
@@ -27,7 +25,7 @@
 
 * **Pré-Requisito:** Ter usuários  disponíveis.
 
-* **Ator Principal:** Sistema.
+* **Ator Principal:** Usuário.
 
 * **Interessados:**
 Usuários que desejam trabalhar coletivamente em prol de um bem maior.
@@ -46,8 +44,34 @@ Usuários que desejam trabalhar coletivamente em prol de um bem maior.
     pagamento após conclusão da tarefa
     O Servidor de Pagamentos pode incluir todos os métodos possíveis de pagamento, incluindo a troca de tarefas como um deles.
 
+### Configurar Conta
+* **Pré-Requisito:** o usuário precisa ser adicionado
 
+* **Ator Principal:** Usuário
 
+* **Garantia de Sucesso:** O usuário deve cadastrar todas as suas informações
+Fluxo Principal:
+      Dados pessoais
+
+        Nome completo 
+
+        Data de nascimento
+        
+  Informações de login
+
+        Usuário
+
+        E-mail
+
+        Senha
+
+  Formas de pagamento
+
+       1. Chave pix
+
+      1. Dados para transferências
+
+   
 
 
 # Casos de Uso Informal

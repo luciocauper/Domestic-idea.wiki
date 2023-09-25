@@ -23,6 +23,28 @@
     
     Caso a tarefa tenha sido concluída:
       1. O aplicativo notificará que determinado usuário concluiu uma determinada tarefa.
+### Divisão de Tarefas 
+
+* **Pré-Requisito:** Ter usuários  disponíveis.
+
+* **Ator Principal:** Sistema.
+
+* **Interessados:**
+Usuários que desejam trabalhar coletivamente em prol de um bem maior.
+
+* **Garantia de sucesso:** O aplicativo irá indicar a seus usuários o que eles devem fazer para que os mesmos consigam dividir suas tarefas igualmente sem nenhum problema maior comitente.
+
+* **Fluxo Principal:**
+
+    O sistema recebe atualização de atividade ou de usuário.
+    O servidor de atualização de tarefas  contata o servidor de conclusão de tarefas, para que assim possa incluir tarefas já concluídas.
+    O servidor da conclusão de tarefas retorna a posição atualizada ao servidor de tarefas concluídas.
+    O sistema atualiza todas as notificações de conclusão e vai para o histórico de tarefas concluídas.
+* **Fluxo Alternativo:**
+
+    O Servidor da tarefa pode colocar outros usuários como secundárias para a que os mesmo concluam as tarefa, na forma que receberam 
+    pagamento após conclusão da tarefa
+    O Servidor de Pagamentos pode incluir todos os métodos possíveis de pagamento, incluindo a troca de tarefas como um deles.
 
 
 

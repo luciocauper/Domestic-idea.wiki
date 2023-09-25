@@ -1,20 +1,32 @@
 # Casos de Uso Completo
 
-# 
+###  Notificar
+  * **Pré-Requisito:** **Pré-Requisito:** Tarefa precisa ter sido adicionada
 
-**Escopo:** Aplicação do Domestic-idea
+*  **Ator principal:** Sistema
 
-**Nível:** Objetivo do usuário
+ * **Interessados:**
 
-**Ator principal:** usuário
+ Usuários que desejam receber informações sobre as tarefas sem ter que entrar no aplicativo 
+ 
+ **Garantia de sucesso:** O aplicativo enviará alertas quando a tarefa estiver pendente e notificará quando quando uma tarefa for concluída. 
 
-**interessados e interesses**
+ * **fluxo Principal:**
+
+    o aplicativo notifica que a tarefa está próxima de seu tempo expirar:
+
+      1. Informa quanto tempo falta para concluir a tarefa
+      1. Informa quando passou até resolver a tarefa 
+     
+    Caso as notificações tenham sido desativadas: 
+      1. O usuário terá que entrar no aplicativo para ter informações sobre as tarefas.
+    
+    Caso a tarefa tenha sido concluída:
+      1. O aplicativo notificará que determinado usuário concluiu uma determinada tarefa.
 
 
 
-**Principal Cenário de Sucesso:**
 
-**Extensões:**
 
 # Casos de Uso Informal
 

@@ -12,7 +12,6 @@
 | Componentes Comprados     | Créditos                                                               |
 | Componentes Livres        | Não tem                                                                |
 | Regras de Negócio         | [Regras de Negocios do Sistema](https://github.com/luciocauper/Domestic-idea/wiki/Regras-de-Neg%C3%B3cios)                                                                   |
-|                           |                                                                        |
 
 
 # Regra de Dominio

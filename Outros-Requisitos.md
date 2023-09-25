@@ -16,7 +16,7 @@
 # Visão 
 | Versão |          Data          |              Descrição             |    Autor   |
 |:------:|:----------------------:|:----------------------------------:|:----------:|
-|        | 25 de Setembro de 2022 | A ser definido, sujeito a mudanças | Davyd  |
+|        | 25 de Setembro de 2022 | A ser definido, sujeito a mudanças | Davyd Alves |
 
 | Introdução                     | O serviço irá atuar na área doméstica                                                                                                                       |
 |--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|

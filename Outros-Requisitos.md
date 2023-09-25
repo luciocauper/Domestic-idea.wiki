@@ -13,6 +13,22 @@
 | Componentes Livres        | Não tem                                                                |
 | Regras de Negócio         | [Regras de Negocios do Sistema](https://github.com/luciocauper/Domestic-idea/wiki/Regras-de-Neg%C3%B3cios)                                                                   |
 
+# Visão 
+| Versão |          Data          |              Descrição             |    Autor   |
+|:------:|:----------------------:|:----------------------------------:|:----------:|
+|        | 25 de Setembro de 2022 | A ser definido, sujeito a mudanças | A definir  |
+
+| Introdução                     | O serviço irá atuar na área doméstica                                                                                                                       |
+|--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Oportunidade de Negócio        | O sistema atual não permite recuperar uma tarefa  já concluída                                                                                              |
+| Definição do Problema          | O sistema oferece suporte ao usuário com problemas de erros de qualquer natureza                                                                            |
+| Posição do Produto             | Cliente com fácil manusei, prático e rápido de interação                                                                                                    |
+| Interessados                   | Publico em geral                                                                                                                                            |
+| Objetivos-chaves de alto nível | Determinar se há tarefas disponiveis e sua dificuldade                                                                                                      |
+| Objetivo do usuário            | Cliente: Adicionar tarefas, remover tarefas, restaurar tarefas, trocar tarefas. Sistema: Determinar tarefas disponiveis, suporte, analizar dados do usuário |
+| Visão geral do aplicativo      | Ajuda em gerenciamento de tarefas domesticas com mais praticidade                                                                                           |
+| Resumo das características     | gerenciar, suporte, remoção, restauração, viabilidade                                                                                                       |
+
 
 # Regra de Dominio
 

@@ -34,7 +34,7 @@
 
 | Versão | Data                   | Descrição                           | Autor        |
 | ------ | ---------------------- | ----------------------------------- | ------------ |
-|        | 08 de setembro de 2023 | A ser definido, sujeito a mudanças. | Vicente Neto |
+|        | 08 de setembro de 2023 | A ser definido, sujeito a mudanças. | Vitória Kelly |
 
 
 | ID | Regras | Mutalidade | Fonte |

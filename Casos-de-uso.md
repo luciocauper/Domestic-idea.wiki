@@ -67,7 +67,26 @@ O usuário deve informar seu dados bancários para pode pagar receber quando com
   * Chave Pix 
   * Dados para transferências
 
-   
+   ### Métodos de Pagamento
+
+* **Pré-Requisito:** Adicionar formas de Pagamento.
+
+* **Ator Principal:** Sistema.
+
+* **Interessados:**
+Usuários que desejam trabalhar a mais e receber pelo serviço prestado.
+
+* **Garantia de sucesso:** O aplicativo iŕá indicar tarefas aos usuários que queiram trabalhar mais e  recebendo pagamento por fazer uma tarefa que não é sua.
+
+* **Fluxo Principal:**
+
+    * O sistema recebe atualização de atividade que o usuário não deseja concluir.
+    * O sistema recebe atualização de formas de pagamento que o usuário deseja incluir.
+    * O servidor de atualização de tarefas  contata o servidor de conclusão de tarefas, para que assim possa incluir tarefas já concluídas.
+    * O servidor da conclusão de tarefas retorna a posição atualizada ao servidor de tarefas concluídas, mas com o nome do usuário que se 
+       colocou para fazer a tarefa. Para que assim o mesmo receba pelo serviço prestado.
+    * O sistema atualiza todas as notificações de conclusão e vai para o histórico de tarefas concluídas.
+
 
 
 # Casos de Uso Informal

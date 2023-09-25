@@ -1,7 +1,7 @@
 # Casos de Uso Completo
 
 ###  Notificar
-  * **Pré-Requisito:** **Pré-Requisito:** Tarefa precisa ter sido adicionada
+  * **Pré-Requisito:** Tarefa precisa ter sido adicionada
 
 *  **Ator principal:** Sistema
 

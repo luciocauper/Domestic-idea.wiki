@@ -1,7 +1,7 @@
 # Especificação Suplementar 
 | Versão |          Data          |              Descrição             |    Autor   |
 |:------:|:----------------------:|:----------------------------------:|:----------:|
-|        | 25 de Setembro de 2022 | A ser definido, sujeito a mudanças | A definir  |
+|        | 25 de Setembro de 2022 | A ser definido, sujeito a mudanças |  Lúcio Cauper |
 
 | Funcionalidade            | Gerenciar tarefas do Dia a Dia                                         |
 |---------------------------|------------------------------------------------------------------------|

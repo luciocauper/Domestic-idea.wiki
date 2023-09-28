@@ -23,14 +23,14 @@
       * O aplicativo notificará que determinado usuário concluiu uma determinada tarefa.
 ### Divisão de Tarefas 
 
-* **Pré-Requisito:** Ter usuários  disponíveis.
+* **Pré-Requisito:** Estar em uma organização.
 
 * **Ator Principal:** Usuário.
 
 * **Interessados:**
 Usuários que desejam trabalhar coletivamente em prol de um bem maior.
 
-* **Garantia de sucesso:** O aplicativo irá indicar a seus usuários o que eles devem fazer para que os mesmos consigam dividir suas tarefas igualmente sem nenhum problema maior comitente.
+* **Garantia de sucesso:** O aplicativo irá indicar a seus usuários o que eles devem fazer para que eles consigam dividir suas tarefas igualmente sem nenhum problema maior comitente.
 
 * **Fluxo Principal:**
 

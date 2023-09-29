@@ -63,7 +63,7 @@ Usuários que desejam trabalhar coletivamente em prol de um bem maior.
     * Senha
 
    **Dados Bancários:** 
-O usuário deve informar seu dados bancários para poder pagar receber quando comprar ou vendo uma tarefa. tais como:
+O usuário deve informar seu dados bancários para poder pagar ou receber quando comprar ou vender uma tarefa. tais como:
   * Chave Pix 
   * Dados para transferências
 

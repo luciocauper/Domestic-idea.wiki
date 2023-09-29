@@ -109,15 +109,15 @@ Usuários que desejam trabalhar a mais e receber pelo serviço prestado.
 
 ###  **Conclusão de tarefa**
   * Selecione a tarefa na tela de rastreamento e clique em Concluída
-  * As tarefas marcadas como concluídas para o histórico do usuário
+  * As tarefas marcadas como concluídas irão para o histórico do usuário
 ###  **Remover uma Tarefa**
  * Selecione um item na tela de rastreamento e clique em remover
- * Itens destinados são removidos automaticamente após alcançarem seus destinos
+ * As tarefas selecionadas são removidas automaticamente após alcançarem seus destinos
 
 ###  **Adicionar Tarefa**
-  * Adicionar Tarefas que com seus respectivos colaboradores.
+  * Adicionar Tarefas com seus respectivos colaboradores.
   * Modificação de Colaboradores.
-  * Adicionar categoria de cada Tarefa.
+  * Marcar como ok para adicionar a nova tarefa.
   * Incluir mais de um colaborador para uma determinada Tarefa.
   * Modificação de Horário de Tarefa.
     

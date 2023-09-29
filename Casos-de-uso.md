@@ -94,8 +94,8 @@ Usuários que desejam trabalhar a mais e receber pelo serviço prestado.
 ###  Descrição Créditos:
 * Este caso de uso descreve como um usuário doméstico utiliza um sistema de gerenciamento de tarefas de casa que inclui um sistema de créditos e a opção de restaurar tarefas excluídas. Cada usuário começa com 6 créditos, e ao completar uma tarefa, ganha automaticamente 1 crédito, restaurando seu saldo para 6. Além disso, o usuário pode restaurar tarefas excluídas, se necessário.
 
-###  Criar uma nova tarefa: 
-* O usuário pode optar por criar uma nova tarefa a partir da tela principal. Ele insere os detalhes da nova tarefa, como descrição, data de vencimento e prioridade, a tarefa é adicionada à lista de tarefas pendentes.
+###  Criar uma organização: 
+* Criar uma organização consistem em criar um espaço virtual onde as pessoas que estejam em um mesmo ambiente físico possam colaborar entre si, realizando o cadastro de tarefas, notificações de conclusão, expiração, adiamento ou cancelamento das atividades
 
 ### Pontos de Extensão: 
 * Este caso de uso pode ser estendido para incluir recursos adicionais, como a compra de créditos adicionais, a definição de recompensas por acumular créditos ou a competição amigável com outros usuários para ver quem acumula mais créditos

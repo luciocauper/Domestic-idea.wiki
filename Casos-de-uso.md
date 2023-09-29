@@ -117,7 +117,7 @@ Usuários que desejam trabalhar a mais e receber pelo serviço prestado.
 ###  **Adicionar Tarefa**
   * Adicionar Tarefas com seus respectivos colaboradores.
   * Modificação de Colaboradores.
-  * Marcar como ok para adicionar a nova tarefa.
+  * Marcar como concluída para adicionar a nova tarefa.
   * Incluir mais de um colaborador para uma determinada Tarefa.
   * Modificação de Horário de Tarefa.
     

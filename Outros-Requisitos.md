@@ -1,7 +1,7 @@
 # Especificação Suplementar 
 | Versão |          Data          |              Descrição             |    Autor   |
 |:------:|:----------------------:|:----------------------------------:|:----------:|
-|        | 25 de Setembro de 2022 | A ser definido, sujeito a mudanças |  Lúcio Cauper |
+|        | 29 de Setembro de 2023 | A ser definido, sujeito a mudanças |  Lúcio Cauper |
 
 | Funcionalidade            | Gerenciar tarefas do Dia a Dia                                         |
 |---------------------------|------------------------------------------------------------------------|
@@ -11,12 +11,25 @@
 | Restrição e Implementação | Java                                                                   |
 | Componentes Comprados     | Créditos                                                               |
 | Componentes Livres        | Não tem                                                                |
-| Regras de Negócio         | [Regras de Negocios do Sistema](https://github.com/luciocauper/Domestic-idea/wiki/Regras-de-Neg%C3%B3cios)                                                                   |
+| Regras de Negócio         | [Regras de Negócios do Sistema](https://github.com/luciocauper/Domestic-idea/wiki/Regras-de-Neg%C3%B3cios)                                                                   |
 
-# Visão 
+# Glossário
+
+| Versão | Data                   | Descrição                           | Autor        |
+| ------ | ---------------------- | ----------------------------------- | ------------ |
+|        | 29 de setembro de 2023 | A ser definido, sujeito a mudanças. | Vicente Neto |
+
+
+| Termo | Descrição/Significado | formato | Relacionado com outros| Valores validos | Regras de Validação |
+| ------ | ---------------------- | ----------------------------------- | ------------ | ------------ | ------------ |
+| Cadastro de atividades | Funcionalidade que permite aos usuários criar e registrar as atividades | não tem | não tem | não tem | não tem |
+
+
+# Visão
+
 | Versão |          Data          |              Descrição             |    Autor   |
 |:------:|:----------------------:|:----------------------------------:|:----------:|
-|        | 25 de Setembro de 2022 | A ser definido, sujeito a mudanças | Davyd Alves |
+|        | 29 de Setembro de 2023 | A ser definido, sujeito a mudanças | Davyd Alves |
 
 | Introdução                     | O serviço irá atuar na área doméstica                                                                                                                       |
 |--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -34,21 +47,10 @@
 
 | Versão | Data                   | Descrição                           | Autor        |
 | ------ | ---------------------- | ----------------------------------- | ------------ |
-|        | 08 de setembro de 2023 | A ser definido, sujeito a mudanças. | Vitória Kelly |
+|        | 29 de setembro de 2023 | A ser definido, sujeito a mudanças. | Vitória Kelly |
 
 
 | ID | Regras | Mutalidade | Fonte |
 | --------------- | ---------------- | ------------- | ------------ |
 |Regra 1| **- Regras de Tarefas** | Alta | Desenvolvedor |
 | | - O usuário pode cadastrar as atividades que precisam ser realizadas na sua casa, informando o nome, a descrição, a frequência e o prazo da atividade. | | |
-
-# Glossário
-
-| Versão | Data                   | Descrição                           | Autor        |
-| ------ | ---------------------- | ----------------------------------- | ------------ |
-|        | 08 de setembro de 2023 | A ser definido, sujeito a mudanças. | Vicente Neto |
-
-
-| Termo | Descrição/Significado | formato | Relacionado com outros| Valores validos | Regras de Validação |
-| ------ | ---------------------- | ----------------------------------- | ------------ | ------------ | ------------ |
-| Cadastro de atividades | Funcionalidade que permite aos usuários criar e registrar as atividades | não tem | não tem | não tem | não tem |

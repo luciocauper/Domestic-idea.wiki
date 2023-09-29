@@ -111,8 +111,8 @@ Usuários que desejam trabalhar a mais e receber pelo serviço prestado.
   * Selecione a tarefa na tela de rastreamento e clique em Concluída
   * As tarefas marcadas como concluídas irão para o histórico do usuário
 ###  **Remover uma Tarefa**
- * Selecione um item na tela de rastreamento e clique em remover
- * As tarefas selecionadas são removidas automaticamente após alcançarem seus destinos
+ * Selecione uma tarefa na tela de rastreamento e clique em remover
+ * As tarefas selecionadas são removidas automaticamente sem ir para o histórico do usuário 
 
 ###  **Adicionar Tarefa**
   * Adicionar Tarefas com seus respectivos colaboradores.

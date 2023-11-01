@@ -14,6 +14,10 @@
 
 ![image](https://github.com/luciocauper/Domestic-idea/assets/142603637/4fcf3c3e-1047-4587-8824-8933bc7bfadd)
 
+## Diagrama de Sequência 
+
+
+
 
 
 

@@ -16,7 +16,7 @@
 
 ## Diagrama de Sequência 
 
-
+![image](https://i.imgur.com/i8aiP8X.png)
 
 
 

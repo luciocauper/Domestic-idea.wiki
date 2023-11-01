@@ -16,10 +16,14 @@
 
 ## Diagrama de Sequência 
 
+### Notificar
 ![image](https://i.imgur.com/i8aiP8X.png)
 
+### Criar conta
+![image](https://i.imgur.com/UhRzdNb.png)
 
-
+### Cadastrar tarefas
+![image](https://i.imgur.com/Bp7B97V.png)
 
 
 

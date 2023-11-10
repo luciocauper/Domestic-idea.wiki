@@ -5,7 +5,7 @@
 
 ### Adicionar Créditos
 
-![Descrição da Imagem][Imgur](https://i.imgur.com/V17rPar.png)
+![Descrição da Imagem](https://i.imgur.com/V17rPar.png)
 
 
  
